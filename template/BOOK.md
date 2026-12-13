@@ -1,7 +1,7 @@
 # 《<书名：项目简称>》
 
 - 框架版本：`v0.1`
-- 运转规矩：`PROTOCOL.md`（开书时从 `book-framework` 根目录复制到与 `BOOK.md` 同级，源件见 [../PROTOCOL.md](../PROTOCOL.md)）
+- 运转规矩：[PROTOCOL.md](PROTOCOL.md)（开书时从 `book-framework` 根目录复制到与 `BOOK.md` 同级）
 - 书库位置：`../book-shelf/library/INDEX.md`（按实际路径或远程仓库地址替换）
 - 创建日期：`<年-月-日>`
 
