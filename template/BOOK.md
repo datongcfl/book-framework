@@ -1,7 +1,7 @@
 # 《<书名：项目简称>》
 
 - 框架版本：`v0.1`
-- 书库位置：`../book-shelf/library/INDEX.md`（按实际路径或远程仓库地址替换）
+- 书库位置：https://github.com/datongcfl/book-shelf/blob/main/library/INDEX.md（如本地已克隆，可改为本地路径如 `../book-shelf/library/INDEX.md`）
 - 创建日期：`<年-月-日>`
 
 ## 书名（项目边界）
