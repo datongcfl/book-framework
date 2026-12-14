@@ -10,7 +10,7 @@
 | 第 2 章 | 写需求 | `dev-spec-write` | 无 | `chapters/02-spec.md` | 未开始 |
 | 第 3 章 | 定方案 | `dev-plan-write` | 无（涉 UI 时在方案文档里定视觉基调与是否复用现有设计系统，禁止写样式代码；落 `tokens.css` 与借 `dev-ui-visual` 放到第 5 章实现） | `chapters/03-plan.md` | 未开始 |
 | 第 4 章 | 拆任务 | `dev-task-split` | 无 | `chapters/04-tasks.md` | 未开始 |
-| 第 5 章 | 实现 | `dev-implement` | 写 React → `dev-react-rules`；新建/重画界面 → `dev-ui-visual`（先落 `tokens.css`）；写交互界面 → `dev-ui-check`（单章合计 ≤ 3 本，按子任务选最紧的 1～2 本） | `chapters/05-implement.md` | 未开始 |
+| 第 5 章 | 实现 | `dev-implement` | 写 React → `dev-react-rules`；新建/重画界面 → `dev-ui-visual`（优先沿用现有设计系统或样式令牌；没有可复用的设计系统或令牌时才新建 `tokens.css`）；写交互界面 → `dev-ui-check`（单章合计 ≤ 3 本，按子任务选最紧的 1～2 本） | `chapters/05-implement.md` | 未开始 |
 | 第 6 章 | 验收 | `dev-verify` | 改动含前端界面 → 必加借 `dev-ui-check` | `chapters/06-verify.md` | 未开始 |
 | 第 7 章 | 审稿 | `dev-code-review` | 改动含 React 或前端界面 → 对照 `dev-react-rules` / `dev-ui-visual` / `dev-ui-check` 审 | `chapters/07-review.md` | 未开始 |
 
