@@ -2,7 +2,7 @@
 
 - 框架版本：`v0.1`
 - 运转规矩：[PROTOCOL.md](PROTOCOL.md)（开书时从 `book-framework` 根目录复制到与 `BOOK.md` 同级）
-- 书库位置：`../book-shelf/library/INDEX.md`（按实际路径或远程仓库地址替换）
+- 书库位置：[公开书库总目](https://github.com/datongcfl/book-shelf/blob/main/library/INDEX.md)（无需先克隆；已有本地副本可改填 `INDEX.md` 路径，相对路径以 `BOOK.md` 所在目录为准，例如 `../book-shelf/library/INDEX.md`）
 - 创建日期：`<年-月-日>`
 
 ## 书名（项目边界）
