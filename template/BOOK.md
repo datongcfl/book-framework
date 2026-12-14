@@ -1,7 +1,8 @@
 # 《<书名：项目简称>》
 
 - 框架版本：`v0.1`
-- 书库位置：https://github.com/datongcfl/book-shelf/blob/main/library/INDEX.md（如本地已克隆，可改为本地路径如 `../book-shelf/library/INDEX.md`）
+- 运转规矩：[PROTOCOL.md](PROTOCOL.md)（开书时从 `book-framework` 根目录复制到与 `BOOK.md` 同级）
+- 书库位置：[公开书库总目](https://github.com/datongcfl/book-shelf/blob/main/library/INDEX.md)（无需先克隆；已有本地副本可改填 `INDEX.md` 路径，相对路径以 `BOOK.md` 所在目录为准，例如 `../book-shelf/library/INDEX.md`）
 - 创建日期：`<年-月-日>`
 
 ## 书名（项目边界）
@@ -19,6 +20,8 @@
 - **冲突裁决顺序**：`用户当次直接指令 ＞ 本书「序言」铁律 ＞ book-shelf 专项工艺书红线 ＞ 主线阶段书默认项`
 
 ## 书签（当前进度，每次停顿必更新）
+
+开新章前，先从 [chapters/chapter-template.md](chapters/chapter-template.md) 复制生成对应章节文件。
 
 - **当前章节**：`第 1 章 <章节名>`（状态：`未开始`）
 - **已定稿章节**：`无`
